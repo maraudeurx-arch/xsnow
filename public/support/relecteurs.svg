@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" role="img" aria-hidden="true">
+  <rect width="800" height="420" rx="28" fill="#F8FAFC"/>
+  <rect x="24" y="24" width="752" height="372" rx="22" fill="#EFF6FF"/>
+  <!-- desk -->
+  <rect x="80" y="280" width="640" height="18" rx="6" fill="#CBD5E1"/>
+  <!-- woman, left, reviewing a report -->
+  <ellipse cx="250" cy="292" rx="70" ry="14" fill="#E2E8F0"/>
+  <circle cx="250" cy="148" r="36" fill="#F4C7A1"/>
+  <path d="M214 142c8-38 64-38 72 2 2 14-8 22-20 24-18 4-42 0-50-10-4-6-4-12-2-16z" fill="#2F1B14"/>
+  <path d="M210 190c8-28 72-28 82 2 6 22 4 62-8 78-22 8-62 8-80-4-8-16-6-50 6-76z" fill="#1D4ED8"/>
+  <rect x="200" y="250" width="72" height="52" rx="6" fill="#FFFFFF" stroke="#334155" stroke-width="2"/>
+  <path d="M210 264h52M210 276h40M210 288h46" stroke="#64748B" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="256" cy="288" r="7" fill="#16A34A"/>
+  <path d="M253 288l2 2 5-5" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- man, right, reviewing a document -->
+  <ellipse cx="550" cy="292" rx="70" ry="14" fill="#E2E8F0"/>
+  <circle cx="550" cy="150" r="36" fill="#C68642"/>
+  <path d="M518 136c10-28 58-24 66 10 2 10-4 16-14 18-20 4-44-2-50-12-4-6-4-12-2-16z" fill="#1C1917"/>
+  <path d="M508 192c10-26 76-26 86 4 6 24 2 62-10 76-24 8-64 6-82-6-8-16-6-48 6-74z" fill="#0F766E"/>
+  <rect x="500" y="248" width="76" height="56" rx="6" fill="#FFFFFF" stroke="#334155" stroke-width="2"/>
+  <path d="M512 264h52M512 276h44M512 288h48" stroke="#64748B" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="558" cy="288" r="7" fill="#16A34A"/>
+  <path d="M555 288l2 2 5-5" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round"/>
+</svg>

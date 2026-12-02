@@ -43,6 +43,8 @@ describe("last screen resume", () => {
     assert.equal(normalizeScreenPath("/../etc"), null);
     assert.equal(normalizeScreenPath("//evil.example"), null);
     assert.equal(isResumableScreen("/mon-profil/inviter/"), true);
+    assert.equal(isResumableScreen("/devenir-relecteur/"), true);
+    assert.equal(isResumableScreen("/verifier-videos/"), true);
     assert.equal(isResumableScreen("/services/garderie/"), true);
     assert.equal(isResumableScreen("/proprietaire/idees/"), false);
     assert.equal(isResumableScreen("/vie-privee/"), false);
