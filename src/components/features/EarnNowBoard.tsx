@@ -152,6 +152,12 @@ export function EarnNowBoard() {
         <Link href="/arbitrage/" className={ctaClass} data-earn-arbiter-cta>
           {copy.arbiterCta}
         </Link>
+        <Link href="/devenir-relecteur/" className={ctaClass} data-earn-reviewer-cta>
+          {copy.reviewer.cta}
+        </Link>
+        <Link href="/verifier-videos/" className={ctaClass} data-earn-video-verify-cta>
+          {copy.videoVerify.cta}
+        </Link>
       </section>
 
       {copy.disclaimer ? (

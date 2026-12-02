@@ -20,6 +20,8 @@ const RESUMABLE_ROOTS = [
   "/telephone",
   "/business",
   "/monetise",
+  "/devenir-relecteur",
+  "/verifier-videos",
   "/sondages",
 ] as const;
 

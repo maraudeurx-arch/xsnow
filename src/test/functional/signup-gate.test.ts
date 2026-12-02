@@ -39,6 +39,8 @@ const MUST_STAY_OPEN = [
   "sondages",
   "vos-idees",
   "gagner-maintenant",
+  "devenir-relecteur",
+  "verifier-videos",
   "mon-profil/inviter",
   "reportage",
   "scenarios",
