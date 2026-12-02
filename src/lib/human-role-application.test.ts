@@ -103,7 +103,18 @@ describe("human-role applications (reviewer and video verifier)", () => {
     assert.match(fr.earnNow.reviewer.humanRule, /Une IA ne signe jamais comme humain/);
     assert.match(fr.earnNow.reviewer.humanRule, /fondateur/);
     assert.match(fr.earnNow.reviewer.humanRule, /Afrique/);
-    assert.match(fr.earnNow.videoVerify.lead, /jumeau numérique/);
+    assert.doesNotMatch(fr.earnNow.videoVerify.lead, /jumeau/i);
+    assert.doesNotMatch(en.earnNow.videoVerify.lead, /twin/i);
+    assert.doesNotMatch(es.earnNow.videoVerify.lead, /gemelo/i);
+    assert.match(fr.earnNow.reviewer.approval, /identité/);
+    assert.match(en.earnNow.reviewer.approval, /identity/);
+    assert.match(es.earnNow.reviewer.approval, /identidad/);
+    for (const m of [fr, en, es]) {
+      assert.match(m.earnNow.videoVerify.approval, /identit|identidad/i);
+      assert.match(m.earnNow.reviewer.roleRule, /identit|identidad/i);
+      assert.match(m.earnNow.videoVerify.roleRule, /identit|identidad/i);
+      assert.match(m.earnNow.videoVerify.doesList.join(" "), /YouTube/);
+    }
     assert.match(fr.earnNow.videoVerify.lead, /Vidéo générée par l.IA/);
     assert.match(fr.earnNow.videoVerify.doesList.join(" "), /fidélité|consentement|Vidéo générée par l.IA/);
 

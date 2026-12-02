@@ -23,7 +23,7 @@ test.describe("Devenir relecteur and Vérifier les vidéos", () => {
     await expect(page.locator("[data-human-role-intro-video]")).toContainText("1 min");
     await expect(page.locator("[data-human-role-rule]")).toContainText("relu par un humain");
     await expect(page.locator("[data-human-role-rule]")).toContainText("Une IA ne signe jamais comme humain");
-    await expect(page.locator("[data-human-role-steps] li")).toHaveCount(6);
+    await expect(page.locator("[data-human-role-steps] li")).toHaveCount(7);
   });
 
   test("the video page title does not say « jumeau », and a Canadian country is refused", async ({ page }) => {
