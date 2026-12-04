@@ -124,3 +124,33 @@ describe("hashing and verification", () => {
     assert.equal(recoveryHashMatches("abc", "abcd"), false);
   });
 });
+
+describe("createRecoveryRecord — copyTo option (audit gap, 2026-12-04)", () => {
+  it("stores the copy destination verbatim when one is provided", async () => {
+    const created = await createRecoveryRecord("mangue", { copyTo: "person@example.com" });
+    assert.equal(created.ok, true);
+    if (!created.ok) return;
+    assert.equal(created.record.copyTo, "person@example.com");
+  });
+
+  it("omits the copyTo key entirely when none is provided", async () => {
+    const created = await createRecoveryRecord("mangue");
+    assert.equal(created.ok, true);
+    if (!created.ok) return;
+    assert.equal("copyTo" in created.record, false);
+  });
+
+  it("never leaks the code through the record, copy destination included", async () => {
+    const created = await createRecoveryRecord("2741", { copyTo: "+1-819-555-0100" });
+    assert.equal(created.ok, true);
+    if (!created.ok) return;
+    const serialized = JSON.stringify(created.record);
+    assert.equal(serialized.includes("2741"), false);
+    assert.equal("code" in created.record, false);
+  });
+
+  it("refuses an invalid code even when a copy destination is provided", async () => {
+    const created = await createRecoveryRecord("1234", { copyTo: "person@example.com" });
+    assert.equal(created.ok, false);
+  });
+});
